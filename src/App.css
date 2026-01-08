@@ -1,0 +1,73 @@
+/* Reset and font setup */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+}
+
+/* Navbar custom styling */
+.navbar {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  transition: color 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+  color: #ff4081 !important;
+}
+
+/* News card styling */
+.container {
+  max-width: 900px;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  display: grid;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #673ab7;
+}
+
+.card-text {
+  font-size: 1rem;
+  color: #555;
+}
+
+button,
+.btn {
+  border-radius: 25px;
+  padding: 8px 20px;
+  font-weight: 500;
+}
+
+/* Hover effect for buttons */
+.btn-primary {
+  background-color: #673ab7;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #512da8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+}
